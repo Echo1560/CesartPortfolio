@@ -1,0 +1,42 @@
+[
+  {
+    "id": "inicio",
+    "label": "Inicio",
+    "title": "Bienvenido",
+    "color": "#ff7a59",
+    "body": [
+      "Mueve al personaje con WASD o las flechas y salta con la barra espaciadora.",
+      "Cada plataforma es una sección: aterriza en ella para leer su contenido, o usa el menú para saltar directo."
+    ]
+  },
+  {
+    "id": "sobre-mi",
+    "label": "Sobre mí",
+    "title": "Sobre mí",
+    "color": "#4ecdc4",
+    "body": [
+      "Aquí va una breve presentación: quién soy, qué hago y qué me apasiona.",
+      "Edita este texto en src/content/sections.json."
+    ]
+  },
+  {
+    "id": "proyectos",
+    "label": "Proyectos",
+    "title": "Proyectos",
+    "color": "#ffd166",
+    "body": ["Una selección de trabajos recientes."],
+    "links": [
+      { "label": "Proyecto de ejemplo", "href": "https://example.com" }
+    ]
+  },
+  {
+    "id": "contacto",
+    "label": "Contacto",
+    "title": "Contacto",
+    "color": "#a78bfa",
+    "body": ["¿Hablamos? Escríbeme y respondo lo antes posible."],
+    "links": [
+      { "label": "Enviar un correo", "href": "mailto:hola@example.com" }
+    ]
+  }
+]

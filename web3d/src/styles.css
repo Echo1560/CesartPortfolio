@@ -1,0 +1,21 @@
+:root { font-family: system-ui, sans-serif; color: #1f2430; }
+html, body, #root { margin: 0; height: 100%; overflow: hidden; background: #cfe8ff; }
+canvas { display: block; }
+
+.nav { position: fixed; top: 12px; left: 50%; transform: translateX(-50%); z-index: 2; }
+.nav ul { display: flex; gap: 8px; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.85); border-radius: 999px; backdrop-filter: blur(6px); }
+.nav button { white-space: nowrap; font: inherit; font-weight: 600; padding: 8px 16px; border: 0; border-radius: 999px; background: transparent; color: inherit; cursor: pointer; }
+.nav button:hover { background: #fff3e6; }
+.nav button[aria-current='location'] { background: #1f2430; color: #fff; }
+.nav button:focus-visible, .panel a:focus-visible { outline: 3px solid #4f46e5; outline-offset: 2px; }
+
+.panel { position: fixed; left: 16px; bottom: 16px; z-index: 2; max-width: min(420px, calc(100vw - 32px)); }
+.panel article { background: rgba(255,255,255,.92); border-left: 8px solid; border-radius: 12px; padding: 12px 20px 16px; box-shadow: 0 8px 24px rgba(0,0,0,.15); animation: pop .25s ease-out; }
+.panel h1 { margin: 4px 0 8px; font-size: 1.4rem; }
+.panel p { margin: 0 0 8px; line-height: 1.45; }
+.panel ul { margin: 0; padding-left: 18px; }
+
+.hint { position: fixed; right: 16px; bottom: 16px; margin: 0; padding: 6px 12px; font-size: .85rem; background: rgba(255,255,255,.8); border-radius: 8px; z-index: 2; }
+
+@keyframes pop { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { .panel article { animation: none; } }
